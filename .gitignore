@@ -7,19 +7,6 @@ __pycache__/
 *.log
 Airbnb_Analysis_logs.log
 
-# Datasets
-Raw Dataset/
-*.csv
-*.xlsx
-*.parquet
-
-# Generated Outputs
-Graph/
-*.png
-*.jpg
-*.jpeg
-*.html
-
 # Environments
 .env
 .venv
