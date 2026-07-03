@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs
+*.log
+Airbnb_Analysis_logs.log
+
+# Datasets
+Raw Dataset/
+*.csv
+*.xlsx
+*.parquet
+
+# Generated Outputs
+Graph/
+*.png
+*.jpg
+*.jpeg
+*.html
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
